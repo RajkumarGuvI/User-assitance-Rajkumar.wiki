@@ -2,4 +2,5 @@
 ## Subtitle
 ### Here is my documentation
 
-|col A| |ColB|
+|col A| Column B|
+|---|---|---|---|
