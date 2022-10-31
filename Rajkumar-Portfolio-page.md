@@ -3,4 +3,4 @@
 ### Here is my documentation
 
 |col A| Column B|
-|---|---|---|---|
+--|---|---|
